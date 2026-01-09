@@ -1,0 +1,3 @@
+@echo off
+echo Starting Social Media Dashboard...
+npm start
